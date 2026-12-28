@@ -1,16 +1,43 @@
-## Hi there 👋
+## Aimen Altaiyeb
 
-<!--
-**aimenAlt/aimenAlt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and product builder. Five years shipping customer-facing web products in React, TypeScript and Node.js.
 
-Here are some ideas to get you started:
+**The more that is at stake, the less I delegate to AI.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[altaiyeb.info](https://altaiyeb.info) · [LinkedIn](https://linkedin.com/in/aimen-altaiyeb)
+
+## Ramblett
+
+<p align="center">
+  <a href="https://ramblett.com">
+    <img src="assets/ramblett.png" width="600" alt="Ramblett on a phone: the capture box, and the organized result">
+  </a>
+</p>
+
+Type or speak anything into one box. It saves at once, and AI turns it into notes, to-dos and calendar events.
+
+My own product for iOS, Android and web, in private beta at [ramblett.com](https://ramblett.com). I designed it, made the product calls, and directed the AI agents that built it.
+
+- Designed to be calm: little text, native on each platform, judged side by side against Apple's apps.
+- Privacy is the promise: phone numbers, emails and card numbers are masked before AI sees them.
+- 397 eval cases gate every model and prompt change. All 66 database tables are under row-level security.
+
+## GoDaddy
+
+Software Development Engineer II since 2025, at GoDaddy since 2022. React and server-rendered Node.js for GoDaddy, Afternic and 123 Reg.
+
+- Rebuilt the gTLD (domain extension) product page
+- Built release automation: library releases become validated pull requests downstream
+- Work on the shared component library: three brands, no forks
+- Primary CI/CD reviewer across frontend teams
+
+## How I use AI
+
+**At GoDaddy:** I plan first and give the AI the context before the details. It never commits or pushes. I review, test, commit and push.
+
+**On Ramblett:** I lead a team of Claude Code agents as CTO, with written rules, independent reviews, release gates and spending limits.
+
+<!-- OPEN-SOURCE:START -->
+<!-- OPEN-SOURCE:END -->
+
+<sub>Austin, TX · Remote · M.B.A. in IT Management · B.S. Computer Science</sub>
