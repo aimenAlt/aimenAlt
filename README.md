@@ -43,7 +43,8 @@ Software Development Engineer II since 2025, at GoDaddy since 2022. React and se
 <!-- OPEN-SOURCE:START -->
 ## Open source
 
-**[green-but-broken](https://github.com/aimenAlt/green-but-broken):** 14 bugs that green tests miss when coding agents write the code. Each has a runnable demo and the cheap check that catches it.
+- **[green-but-broken](https://github.com/aimenAlt/green-but-broken):** 14 bugs that green tests miss when coding agents write the code. Each has a runnable demo and the cheap check that catches it.
+- **[cheapest-that-passes](https://github.com/aimenAlt/cheapest-that-passes):** Finds the cheapest AI model that gets your own examples right, and gives you the code to use it.
 <!-- OPEN-SOURCE:END -->
 
 <sub>Austin, TX · Remote · M.B.A. in IT Management · B.S. Computer Science</sub>
