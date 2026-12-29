@@ -32,7 +32,7 @@ Software Development Engineer II since 2025, at GoDaddy since 2022. React and se
 - Rebuilt the gTLD (domain extension) product page
 - Built release automation: library releases become validated pull requests downstream
 - Work on the shared component library: three brands, no forks
-- Primary CI/CD reviewer across frontend teams
+- The team's go-to person for CI/CD
 
 ## How I use AI
 
