@@ -10,7 +10,10 @@ Software engineer and product builder. Five years shipping customer-facing web p
 
 <p align="center">
   <a href="https://ramblett.com">
-    <img src="assets/ramblett.png" width="600" alt="Ramblett on a phone: the capture box, and the organized result">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ramblett-dark.webp">
+      <img src="assets/ramblett-light.webp" width="520" alt="Ramblett on iPhone: one sentence in the capture box, and the event, to-do, note and grocery item it became">
+    </picture>
   </a>
 </p>
 
