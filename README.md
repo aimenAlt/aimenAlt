@@ -16,11 +16,11 @@ Software engineer and product builder. Five years shipping customer-facing web p
 
 Type or speak anything into one box. It saves at once, and AI turns it into notes, to-dos and calendar events.
 
-My own product for iOS, Android and web, in private beta at [ramblett.com](https://ramblett.com). I designed it, made the product calls, and directed the AI agents that built it.
+My own product for iOS, Android and web, in private beta at [ramblett.com](https://ramblett.com). I designed it, made the product calls, and directed the AI agents that built it. The source is private; [the showcase](https://github.com/aimenAlt/ramblett) has more.
 
 - Designed to be calm: little text, native on each platform, judged side by side against Apple's apps.
 - Privacy is the promise: phone numbers, emails and card numbers are masked before AI sees them.
-- 397 eval cases gate every model and prompt change. All 66 database tables are under row-level security.
+- Over 400 eval cases gate every model and prompt change. Every database table is under row-level security.
 
 ## GoDaddy
 
