@@ -41,6 +41,9 @@ Software Development Engineer II since 2025, at GoDaddy since 2022. React and se
 **On Ramblett:** I lead a team of Claude Code agents as CTO, with written rules, independent reviews, release gates and spending limits.
 
 <!-- OPEN-SOURCE:START -->
+## Open source
+
+**[green-but-broken](https://github.com/aimenAlt/green-but-broken):** 14 bugs that green tests miss when coding agents write the code. Each has a runnable demo and the cheap check that catches it.
 <!-- OPEN-SOURCE:END -->
 
 <sub>Austin, TX · Remote · M.B.A. in IT Management · B.S. Computer Science</sub>
