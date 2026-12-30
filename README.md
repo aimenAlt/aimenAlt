@@ -19,7 +19,7 @@ Software engineer and product builder. Five years shipping customer-facing web p
 
 Type or speak anything into one box. It saves at once, and AI turns it into notes, to-dos and calendar events.
 
-My own product for iOS, Android and web, in private beta at [ramblett.com](https://ramblett.com). I designed it, made the product calls, and directed the AI agents that built it. The source is private; [the showcase](https://github.com/aimenAlt/ramblett) has more.
+My own product for iOS, Android and web. Anyone can use it on the web at [ramblett.com](https://ramblett.com), and the iPhone and Android apps are in beta. I designed it, made the product calls, and directed the AI agents that built it. The source is private; [the showcase](https://github.com/aimenAlt/ramblett) has more.
 
 - Designed to be calm: little text, native on each platform, judged side by side against Apple's apps.
 - Privacy is the promise: phone numbers, emails and card numbers are masked before AI sees them.
@@ -29,6 +29,7 @@ My own product for iOS, Android and web, in private beta at [ramblett.com](https
 
 Software Development Engineer II since 2025, at GoDaddy since 2022. React and server-rendered Node.js for GoDaddy, Afternic and 123 Reg.
 
+- My main work is with the business side: with the marketing team, I build web pages, components and experiments and put them live
 - Rebuilt the gTLD (domain extension) product page
 - Built release automation: library releases become validated pull requests downstream
 - Work on the shared component library: three brands, no forks
