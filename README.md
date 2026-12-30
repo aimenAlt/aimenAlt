@@ -32,6 +32,7 @@ Software Development Engineer II since 2025, at GoDaddy since 2022. React and se
 - My main work is with the business side: with the marketing team, I build web pages, components and experiments and put them live
 - Rebuilt the gTLD (domain extension) product page
 - Built release automation: library releases become validated pull requests downstream
+- Moved the component library and the website's rendering layer from React 18 to 19 on my own
 - Work on the shared component library: three brands, no forks
 - The team's go-to person for CI/CD
 
